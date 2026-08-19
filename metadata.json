@@ -1,0 +1,6 @@
+{
+  "name": "RefillMate - Autonomous Replenishment Agent",
+  "description": "Autonomous laundry detergent commerce agent for HUL Techtonic that senses acoustic wash signatures, predicts depletion, optimizes dosage for water hardness, negotiates refill nodes, and executes opportunistic refills.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

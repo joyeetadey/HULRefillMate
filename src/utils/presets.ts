@@ -1,0 +1,108 @@
+import { ScenarioPreset } from '../types';
+
+export const SCENARIO_PRESETS: ScenarioPreset[] = [
+  {
+    id: 'preset-normal',
+    name: 'Normal Routine',
+    subtitle: 'Standard 5.8 cycles/wk • 280 ppm • Auto-Refill',
+    iconName: 'Sparkles',
+    household: {
+      currentStockMl: 126,
+      percentRemaining: 32,
+      weeklyCycles: 6,
+      avgCyclesPerWeek: 5.8,
+      depletionDays: 3.1,
+      lastCycleTimestamp: 'Tuesday 19:42',
+    },
+    waterPpm: 280,
+    autonomy: 'auto_refill',
+    schedule: {
+      event: 'Gym Session',
+      day: 'Thursday',
+      time: '6:00 PM',
+      stationName: 'EcoKirana Partner Station',
+      detourMeters: 200,
+      location: '100ft Road, Indiranagar',
+    },
+    description:
+      'Standard weekly pattern. Agent senses cycle, calculates 3-day depletion, and aligns auto-refill with Thursday gym trip.',
+  },
+  {
+    id: 'preset-heavy',
+    name: 'Heavy Laundry Spike',
+    subtitle: 'Monsoon / Guests • 9.5 cycles/wk • Rapid depletion',
+    iconName: 'Zap',
+    household: {
+      currentStockMl: 64,
+      percentRemaining: 16,
+      weeklyCycles: 10,
+      avgCyclesPerWeek: 9.5,
+      depletionDays: 1.3,
+      lastCycleTimestamp: 'Today 14:15',
+    },
+    waterPpm: 280,
+    autonomy: 'auto_refill',
+    schedule: {
+      event: 'Evening Grocery Run',
+      day: 'Tomorrow (Wednesday)',
+      time: '7:30 PM',
+      stationName: 'GreenMart Superstore',
+      detourMeters: 150,
+      location: '14th Cross Supermarket',
+    },
+    description:
+      'Multiple back-to-back wash signals detected. Depletion jumps forward to 1.3 days. Agent dynamically advances replenishment window!',
+  },
+  {
+    id: 'preset-soft-water',
+    name: 'Soft Water / Filter Added',
+    subtitle: '110 ppm • Ultra-low 28ml dosage • Extended lifespan',
+    iconName: 'Droplets',
+    household: {
+      currentStockMl: 140,
+      percentRemaining: 35,
+      weeklyCycles: 5,
+      avgCyclesPerWeek: 5.2,
+      depletionDays: 5.4,
+      lastCycleTimestamp: 'Monday 08:30',
+    },
+    waterPpm: 110,
+    autonomy: 'auto_refill',
+    schedule: {
+      event: 'Weekend Farmers Market',
+      day: 'Saturday',
+      time: '10:30 AM',
+      stationName: 'EcoKirana Partner Station',
+      detourMeters: 200,
+      location: 'Indiranagar Parkside',
+    },
+    description:
+      'Soft water profile reduces dosage to 28ml (-33%). Detergent lifespan extends to 5.4 days; agent defers refill order accordingly.',
+  },
+  {
+    id: 'preset-approval-mode',
+    name: 'High-Governance (Confirm First)',
+    subtitle: 'Autonomy: Confirm Before Purchase • User Approval',
+    iconName: 'ShieldCheck',
+    household: {
+      currentStockMl: 110,
+      percentRemaining: 28,
+      weeklyCycles: 6,
+      avgCyclesPerWeek: 5.8,
+      depletionDays: 2.8,
+      lastCycleTimestamp: 'Tuesday 20:10',
+    },
+    waterPpm: 310,
+    autonomy: 'confirm',
+    schedule: {
+      event: 'Office Commute',
+      day: 'Thursday',
+      time: '6:30 PM',
+      stationName: 'EcoKirana Partner Station',
+      detourMeters: 200,
+      location: '100ft Road Corridor',
+    },
+    description:
+      'Agent conducts complete multi-station negotiation and reserve prep, but awaits single-click biometric approval from the user.',
+  },
+];
